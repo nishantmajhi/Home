@@ -1,0 +1,22 @@
+// How Cloudflare Workers Builds deploys manishmajhi.com.np from this repo.
+//
+// This is the configuration Workers Builds generated when the repository had
+// none, committed unchanged so that what deploys the site is in the repo. The
+// name must stay "home": Workers Builds fails a build whose name does not
+// match the Worker in the dashboard.
+//
+// The assets directory is the whole checkout, so .assetsignore (beside this
+// file) is what keeps the README, the review, the tests and the rest of the
+// private repository off the public site. tests/deploy.test.js lists what a
+// deploy would upload and fails on anything that is not part of the site.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "home",
+  "compatibility_date": "2026-11-18",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "."
+  }
+}

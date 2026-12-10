@@ -1,0 +1,14 @@
+# What Wrangler leaves out when it uploads this directory as the site.
+# Gitignore syntax. Wrangler never uploads this file itself.
+#
+# An allowlist: everything at the top level is ignored, then the site's own
+# files and folders are let back in. Anything new added at the top level stays
+# private until it is named here. The repository is private; the site is not.
+
+/*
+!/index.html
+!/favicon.ico
+!/robots.txt
+!/sitemap.xml
+!/css/
+!/devi/

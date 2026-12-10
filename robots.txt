@@ -1,0 +1,11 @@
+# manishmajhi.com.np
+#
+# Cloudflare may put its own managed block above this when it serves the file
+# (content signals, and Disallow groups for AI crawlers if that is switched on
+# in the dashboard). Crawlers combine groups for the same user agent, so the
+# rules below hold alongside it.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://manishmajhi.com.np/sitemap.xml

@@ -1,0 +1,1308 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>जगदम्बिका</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+
+    <!-- Primary SEO -->
+    <meta
+      name="description"
+      content="Explore the Kalika Yantra in immersive 3D. Each sacred layer - the transcendent Bindu, the Trikona triangles, the Padma lotus, and the earthly Bhupura - rendered as interactive sacred geometry you can rotate and explore."
+    />
+    <meta
+      name="keywords"
+      content="Kalika Yantra, Kali Yantra, 3D sacred geometry, Hindu art, Hindu yantra, interactive yantra, WebGL yantra, Bindu, Trikona, Padma, Bhupura, sacred geometry 3D, yantra visualization, Manish Majhi, जगदम्बिका, कालीका यन्त्र"
+    />
+    <meta name="author" content="Manish Majhi" />
+    <meta
+      name="robots"
+      content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+    />
+    <link rel="canonical" href="https://manishmajhi.com.np/devi/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Manish Majhi" />
+    <meta property="og:title" content="जगदम्बिका - 3D Kalika Yantra" />
+    <meta
+      property="og:description"
+      content="Explore the Kalika Yantra in immersive 3D. Rotate, zoom and discover each sacred layer - from the transcendent Bindu at the apex to the earthly Bhupura at the base."
+    />
+    <meta property="og:url" content="https://manishmajhi.com.np/devi/" />
+    <meta
+      property="og:image"
+      content="https://manishmajhi.com.np/devi/img/yantra.webp"
+    />
+    <meta
+      property="og:image:alt"
+      content="3D Kalika Yantra sacred geometry visualization"
+    />
+    <meta property="og:image:width" content="3604" />
+    <meta property="og:image:height" content="3604" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@manishmajhi" />
+    <meta name="twitter:creator" content="@manishmajhi" />
+    <meta name="twitter:title" content="जगदम्बिका - 3D Kalika Yantra" />
+    <meta
+      name="twitter:description"
+      content="Explore the Kalika Yantra in immersive 3D. Rotate, zoom and discover each sacred layer - from the transcendent Bindu to the earthly Bhupura."
+    />
+    <meta
+      name="twitter:image"
+      content="https://manishmajhi.com.np/devi/img/yantra.webp"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="3D Kalika Yantra sacred geometry visualization"
+    />
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://manishmajhi.com.np/#website",
+            "url": "https://manishmajhi.com.np/",
+            "name": "Manish Majhi",
+            "description": "Interactive 3D sacred geometry and Hindu art by Manish Majhi.",
+            "author": {
+              "@type": "Person",
+              "name": "Manish Majhi",
+              "url": "https://manishmajhi.com.np/"
+            }
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "https://manishmajhi.com.np/devi/",
+            "name": "जगदम्बिका - 3D Kalika Yantra",
+            "url": "https://manishmajhi.com.np/devi/",
+            "description": "Interactive 3D visualization of the sacred Kalika Yantra - an ancient Hindu geometric diagram where each symbol rises at its own spiritual elevation, from the cosmic Bindu at the summit to the earthly Bhupura at the base.",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript and WebGL",
+            "creator": {
+              "@type": "Person",
+              "name": "Manish Majhi",
+              "url": "https://manishmajhi.com.np/"
+            },
+            "image": "https://manishmajhi.com.np/devi/img/yantra.webp",
+            "keywords": "Kalika Yantra, Kali Yantra, 3D sacred geometry, 3D yantra, Hindu yantra",
+            "inLanguage": "en",
+            "isAccessibleForFree": true
+          },
+          {
+            "@type": "CreativeWork",
+            "@id": "https://manishmajhi.com.np/devi/#yantra",
+            "name": "Kalika Yantra",
+            "alternateName": "कालीका यन्त्र",
+            "description": "The Kalika Yantra is a sacred Hindu geometric diagram associated with the goddess Kali. It contains nested downward-pointing triangles (Trikona), concentric circles (Chakra), an eight-petal lotus (Padma), and a square earth-citadel (Bhupura), with the cosmic point Bindu at its centre.",
+            "image": "https://manishmajhi.com.np/devi/img/yantra.webp",
+            "creator": {
+              "@type": "Person",
+              "name": "Manish Majhi"
+            },
+            "about": {
+              "@type": "Thing",
+              "name": "Sacred Geometry",
+              "sameAs": "https://en.wikipedia.org/wiki/Yantra"
+            }
+          }
+        ]
+      }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- 2D fallback styles are injected inside the body <noscript> block below,
+         where browsers reliably apply them when JS is disabled. -->
+
+    <!-- 3D page styles -->
+    <style>
+      *,
+      *::before,
+      *::after {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --red: hsl(0, 100%, 40%);
+        --red-glow: hsl(0, 100%, 50%);
+        --white: #ffffff;
+        --silver: rgba(255, 255, 255, 0.55);
+        --dim: rgba(255, 255, 255, 0.22);
+        --accent: rgba(255, 230, 180, 0.7);
+        --bg: hsl(0, 0%, 0%);
+        --surface: hsl(0, 0%, 6%);
+        --font-display: "Newsreader", Georgia, serif;
+        --font-body: "Newsreader", Georgia, serif;
+        --font-ui: "Newsreader", Georgia, serif;
+        --header-h: 100px;
+        --footer-h: 64px;
+      }
+
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        background: var(--bg);
+        color: var(--white);
+        font-family: var(--font-ui);
+        overscroll-behavior: none;
+      }
+
+      /* -- Canvas -- */
+      #three-canvas {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        display: block;
+        touch-action: none;
+      }
+
+      /* -- Full-screen UI shell -- */
+      #ui-shell {
+        position: fixed;
+        inset: 0;
+        z-index: 10;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        pointer-events: none;
+        overflow: hidden;
+      }
+
+      /* -- Header -- */
+      header.ui-header {
+        width: 100%;
+        height: var(--header-h);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-end;
+        padding-bottom: 12px;
+        flex-shrink: 0;
+      }
+
+      /* Mantra line - red, Newsreader, xx-large (mirrors devi.html h1) */
+      h1.title-mantra {
+        font-family: var(--font-display);
+        font-size: clamp(
+          1.125rem,
+          3.5vw,
+          1.75rem
+        ); /* approx xx-large, responsive */
+        font-weight: 400;
+        color: var(--red);
+        text-shadow: 0 0 28px hsla(0, 100%, 50%, 0.3);
+        text-align: center;
+        white-space: nowrap;
+      }
+
+      /* Decorative rule */
+      .title-line {
+        width: 100px;
+        height: 1px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          var(--silver),
+          transparent
+        );
+        margin-top: 10px;
+        flex-shrink: 0;
+      }
+
+      /* -- Spacer -- */
+      .canvas-spacer {
+        flex: 1 1 auto;
+      }
+
+      /* -- Footer -- */
+      footer.ui-footer {
+        width: 100%;
+        height: var(--footer-h);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+
+      /* Toggle button - same palette as devi.html details/summary */
+      .auto-btn {
+        font-family: var(--font-display);
+        font-size: clamp(0.5rem, 1.6vw, 0.65rem);
+        letter-spacing: 0.25em;
+        color: var(--dim);
+        background: none;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        padding: 8px 22px;
+        cursor: pointer;
+        pointer-events: auto;
+        text-transform: uppercase;
+        transition:
+          color 0.3s,
+          border-color 0.3s;
+        white-space: nowrap;
+        border-radius: 0.25rem;
+      }
+      .auto-btn:hover {
+        color: var(--white);
+        border-color: var(--silver);
+      }
+      .auto-btn.active {
+        color: var(--red-glow);
+        border-color: hsla(0, 100%, 50%, 0.35);
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- ════════════════════════════════════════════════════════════
+         NO-JS FALLBACK - entire 2D page lives inside <noscript>.
+         When JS is enabled this block is completely ignored.
+         ════════════════════════════════════════════════════════════ -->
+    <noscript>
+      <style>
+        /* -- Reset -- */
+        *,
+        *::before,
+        *::after {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+        }
+
+        /* -- Base - one scrollbar on html only -- */
+        html {
+          overflow-y: scroll;
+          overflow-x: hidden;
+          background-color: hsl(0, 0%, 0%);
+          width: auto;
+        }
+        body {
+          width: auto;
+          height: auto;
+          overflow: visible;
+          background-color: hsl(0, 0%, 0%);
+          color: hsl(0, 0%, 100%);
+          font-family: "Newsreader", Georgia, serif;
+        }
+
+        /* -- Yantra figure -- */
+        figure {
+          margin: 0 0 1rem;
+          text-align: center;
+        }
+
+        /* -- Mantra heading -- */
+        h1 {
+          text-align: center;
+          color: hsl(0, 100%, 40%);
+          font-family: "Newsreader", Georgia, serif;
+          font-weight: 400;
+          margin-bottom: 0.5rem;
+        }
+
+        /* -- Accordion -- */
+        details {
+          border-radius: 0.4rem;
+          padding: 1rem;
+          background-color: hsl(0, 0%, 6%);
+        }
+        details summary {
+          color: hsl(0, 0%, 75%);
+          cursor: pointer;
+          transition: color 0.4s;
+          list-style: none;
+        }
+        details summary::-webkit-details-marker {
+          display: none;
+        }
+        details summary::before {
+          content: "▷  ";
+          font-size: 0.75em;
+          opacity: 0.5;
+        }
+        details[open] summary::before {
+          content: "▽  ";
+        }
+        summary:hover {
+          color: hsl(0, 100%, 50%);
+        }
+        details[open] summary {
+          color: hsl(0, 100%, 40%);
+        }
+        details p {
+          margin: 0.75rem 1rem;
+          border-top: 1px dotted hsl(0, 0%, 50%);
+          padding-top: 0.75rem;
+          line-height: 1.5rem;
+          color: hsl(0, 0%, 88%);
+        }
+
+        /* -- Hide 3D elements -- */
+        #three-canvas,
+        #ui-shell {
+          display: none !important;
+        }
+
+        /* -- Responsive -- */
+        @media (orientation: landscape) {
+          body {
+            margin: 2rem auto 0;
+            padding-bottom: 2rem;
+          }
+          h1 {
+            font-size: xx-large;
+          }
+          figure svg {
+            height: 90dvh;
+          }
+          article {
+            margin-inline: 4rem;
+          }
+          details {
+            margin-bottom: 0.75rem;
+          }
+          details summary {
+            font-size: 1.125rem;
+          }
+          details p {
+            font-size: 0.95rem;
+          }
+        }
+        @media (orientation: portrait) {
+          body {
+            padding: 2rem;
+          } /* padding, not margin - avoids adding to width */
+          h1 {
+            font-size: 1.125rem;
+          }
+          figure svg {
+            width: 100%;
+          } /* 100% of padded body, no calc needed */
+          details {
+            margin-bottom: 0.6rem;
+          }
+          details summary {
+            font-size: 1rem;
+          }
+          details p {
+            font-size: 0.8rem;
+          }
+        }
+      </style>
+
+      <h1>ॐ क्रीं कालिकायै नमः</h1>
+      <figure>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="-1802 -1802 3604 3604" role="img" aria-label="Kalika Yantra" fill="none" stroke="#e8e8e8">
+          <title>Kalika Yantra</title>
+          <g stroke-width="20.9" stroke-linejoin="miter">
+          <polygon points="-1306.2,-1306.2 -286.6,-1306.2 -286.6,-1448.9 -722.3,-1448.9 -722.3,-1696.5 722.3,-1696.5 722.3,-1448.9 286.6,-1448.9 286.6,-1306.2 1306.2,-1306.2 1306.2,-286.6 1448.9,-286.6 1448.9,-722.3 1696.5,-722.3 1696.5,722.3 1448.9,722.3 1448.9,286.6 1306.2,286.6 1306.2,1306.2 286.6,1306.2 286.6,1448.9 722.3,1448.9 722.3,1696.5 -722.3,1696.5 -722.3,1448.9 -286.6,1448.9 -286.6,1306.2 -1306.2,1306.2 -1306.2,286.6 -1448.9,286.6 -1448.9,722.3 -1696.5,722.3 -1696.5,-722.3 -1448.9,-722.3 -1448.9,-286.6 -1306.2,-286.6"/>
+          <polygon points="-1239.2,-1239.2 -219.7,-1239.2 -219.7,-1515.7 -655.4,-1515.7 -655.4,-1629.5 655.4,-1629.5 655.4,-1515.7 219.7,-1515.7 219.7,-1239.2 1239.2,-1239.2 1239.2,-219.7 1515.7,-219.7 1515.7,-655.4 1629.5,-655.4 1629.5,655.4 1515.7,655.4 1515.7,219.7 1239.2,219.7 1239.2,1239.2 219.7,1239.2 219.7,1515.7 655.4,1515.7 655.4,1629.5 -655.4,1629.5 -655.4,1515.7 -219.7,1515.7 -219.7,1239.2 -1239.2,1239.2 -1239.2,219.7 -1515.7,219.7 -1515.7,655.4 -1629.5,655.4 -1629.5,-655.4 -1515.7,-655.4 -1515.7,-219.7 -1239.2,-219.7"/>
+          </g>
+          <path stroke-width="7.65" d="M-732.75 -1710.78H732.75M-1316.65 -1320.48H-276.15M276.15 -1320.48H1316.65M-1706.95 -736.58H-1438.45M1438.45 -736.58H1706.95M-1459.35 -300.88H-1295.75M1295.75 -300.88H1459.35M-732.75 1434.62H-276.15M276.15 1434.62H732.75M-665.85 -1529.98H-209.25M209.25 -1529.98H665.85M-1526.15 205.43H-1228.75M1228.75 205.43H1526.15M-1639.95 641.12H-1505.25M1505.25 641.12H1639.95M-1249.65 1224.92H-209.25M209.25 1224.92H1249.65M-665.85 1615.22H665.85"/>
+          <circle r="586.93" stroke-width="12.5"/>
+          <circle r="626.7" stroke-width="12.67"/>
+          <circle r="668.28" stroke-width="12.5"/>
+          <circle r="707.94" stroke-width="12.48"/>
+          <circle r="1074.44" stroke-width="16.74"/>
+          <circle r="1141.55" stroke-width="16.74"/>
+          <defs><path id="yp" d="M650.4 -269.4C652.87 -270.4 655.33 -271.42 657.8 -272.4C660.29 -273.39 662.78 -274.4 665.3 -275.3C667.81 -276.2 670.35 -277.02 672.9 -277.8C675.48 -278.59 678.09 -279.32 680.7 -280C683.32 -280.68 685.95 -281.33 688.6 -281.9C691.25 -282.47 693.92 -282.95 696.6 -283.4C699.29 -283.85 701.99 -284.26 704.7 -284.6C707.33 -284.93 709.96 -285.21 712.6 -285.4C717.99 -285.79 723.4 -285.78 728.8 -285.6C733.78 -285.44 738.76 -285.13 743.7 -284.5C748.37 -283.9 753.02 -283.08 757.6 -282C761.89 -280.98 766.13 -279.73 770.3 -278.3C774.33 -276.92 778.3 -275.33 782.2 -273.6C786 -271.92 789.76 -270.11 793.4 -268.1C796.93 -266.16 800.36 -264.05 803.7 -261.8C807.04 -259.55 810.24 -257.09 813.4 -254.6C816.54 -252.12 819.65 -249.6 822.6 -246.9C825.56 -244.19 828.37 -241.33 831.1 -238.4C839.46 -229.44 846.66 -219.37 853.2 -209C855.43 -205.46 857.56 -201.85 859.6 -198.2C861.7 -194.45 863.7 -190.65 865.6 -186.8C867.54 -182.88 869.37 -178.91 871.1 -174.9C872.88 -170.78 874.37 -166.54 876.1 -162.4C877.81 -158.31 879.52 -154.21 881.4 -150.2C883.22 -146.31 885.19 -142.49 887.2 -138.7C889.19 -134.96 891.23 -131.24 893.4 -127.6C895.54 -124.01 897.79 -120.48 900.1 -117C902.36 -113.59 904.68 -110.2 907.1 -106.9C909.51 -103.6 912.01 -100.36 914.6 -97.2C917.15 -94.09 919.82 -91.09 922.5 -88.1C925.19 -85.09 927.91 -82.11 930.7 -79.2C933.47 -76.31 936.3 -73.47 939.2 -70.7C942.1 -67.93 945.08 -65.24 948.1 -62.6C951.11 -59.97 954.18 -57.4 957.3 -54.9C960.42 -52.4 963.59 -49.97 966.8 -47.6C970.05 -45.2 973.36 -42.87 976.7 -40.6C980.03 -38.34 983.39 -36.14 986.8 -34C990.26 -31.83 993.75 -29.72 997.3 -27.7C1000.85 -25.68 1004.48 -23.79 1008.1 -21.9C1011.78 -19.99 1015.45 -18.07 1019.2 -16.3C1024.06 -14 1029.03 -11.94 1034 -9.9C1035.99 -9.08 1037.99 -8.29 1040 -7.5C1041.99 -6.72 1043.98 -5.92 1046 -5.2C1047.98 -4.49 1049.99 -3.84 1052 -3.2C1053.99 -2.57 1055.98 -1.94 1058 -1.4C1059.98 -0.87 1062.01 -0.5 1064 -0C1062.01 0.5 1059.98 0.87 1058 1.4C1055.98 1.94 1053.99 2.57 1052 3.2C1049.99 3.84 1047.98 4.49 1046 5.2C1043.98 5.92 1041.99 6.72 1040 7.5C1037.99 8.29 1035.99 9.08 1034 9.9C1029.03 11.94 1024.06 14 1019.2 16.3C1015.45 18.07 1011.78 19.99 1008.1 21.9C1004.48 23.79 1000.85 25.68 997.3 27.7C993.75 29.72 990.26 31.83 986.8 34C983.39 36.14 980.03 38.34 976.7 40.6C973.36 42.87 970.05 45.2 966.8 47.6C963.59 49.97 960.42 52.4 957.3 54.9C954.18 57.4 951.11 59.97 948.1 62.6C945.08 65.24 942.1 67.93 939.2 70.7C936.3 73.47 933.47 76.31 930.7 79.2C927.91 82.11 925.19 85.09 922.5 88.1C919.82 91.09 917.15 94.09 914.6 97.2C912.01 100.36 909.51 103.6 907.1 106.9C904.68 110.2 902.36 113.59 900.1 117C897.79 120.48 895.54 124.01 893.4 127.6C891.23 131.24 889.19 134.96 887.2 138.7C885.19 142.49 883.22 146.31 881.4 150.2C879.52 154.21 877.81 158.31 876.1 162.4C874.37 166.54 872.88 170.78 871.1 174.9C869.37 178.91 867.54 182.88 865.6 186.8C863.7 190.65 861.7 194.45 859.6 198.2C857.56 201.85 855.43 205.46 853.2 209C846.66 219.37 839.46 229.44 831.1 238.4C828.37 241.33 825.56 244.19 822.6 246.9C819.65 249.6 816.54 252.12 813.4 254.6C810.24 257.09 807.04 259.55 803.7 261.8C800.36 264.05 796.93 266.16 793.4 268.1C789.76 270.11 786 271.92 782.2 273.6C778.3 275.33 774.33 276.92 770.3 278.3C766.13 279.73 761.89 280.98 757.6 282C753.02 283.08 748.37 283.9 743.7 284.5C738.76 285.13 733.78 285.44 728.8 285.6C723.4 285.78 717.99 285.79 712.6 285.4C709.96 285.21 707.33 284.93 704.7 284.6C701.99 284.26 699.29 283.85 696.6 283.4C693.92 282.95 691.25 282.47 688.6 281.9C685.95 281.33 683.32 280.68 680.7 280C678.09 279.32 675.48 278.59 672.9 277.8C670.35 277.02 667.81 276.2 665.3 275.3C662.78 274.4 660.29 273.39 657.8 272.4C655.33 271.42 652.87 270.4 650.4 269.4"/><path id="yq" d="M693 -116C694.1 -114.1 695.14 -112.17 696.3 -110.3C697.5 -108.36 698.79 -106.47 700.1 -104.6C701.43 -102.7 702.79 -100.83 704.2 -99C705.69 -97.06 707.28 -95.21 708.8 -93.3C710.31 -91.41 711.68 -89.4 713.3 -87.6C715.13 -85.56 717.25 -83.82 719.2 -81.9C720.85 -80.28 722.47 -78.63 724.1 -77C725.3 -75.8 726.49 -74.59 727.7 -73.4C730.11 -71.04 732.59 -68.76 735.1 -66.5C737.59 -64.26 740.14 -62.06 742.7 -59.9C745.27 -57.73 747.85 -55.57 750.5 -53.5C753.15 -51.43 755.87 -49.46 758.6 -47.5C761.3 -45.56 764.04 -43.66 766.8 -41.8C769.54 -39.96 772.31 -38.17 775.1 -36.4C777.94 -34.6 780.8 -32.81 783.7 -31.1C786.57 -29.41 789.47 -27.78 792.4 -26.2C795.34 -24.61 798.32 -23.11 801.3 -21.6C804.29 -20.08 807.27 -18.54 810.3 -17.1C813.37 -15.64 816.47 -14.23 819.6 -12.9C823.03 -11.45 826.55 -10.21 830 -8.8C832.01 -7.98 833.98 -7.07 836 -6.3C837.98 -5.54 839.99 -4.88 842 -4.2C844.66 -3.3 847.31 -2.4 850 -1.6C851.92 -1.03 853.86 -0.51 855.8 -0C853.86 0.51 851.92 1.03 850 1.6C847.31 2.4 844.66 3.3 842 4.2C839.99 4.88 837.98 5.54 836 6.3C833.98 7.07 832.01 7.98 830 8.8C826.55 10.21 823.03 11.45 819.6 12.9C816.47 14.23 813.37 15.64 810.3 17.1C807.27 18.54 804.29 20.08 801.3 21.6C798.32 23.11 795.34 24.61 792.4 26.2C789.47 27.78 786.57 29.41 783.7 31.1C780.8 32.81 777.94 34.6 775.1 36.4C772.31 38.17 769.54 39.96 766.8 41.8C764.04 43.66 761.3 45.56 758.6 47.5C755.87 49.46 753.15 51.43 750.5 53.5C747.85 55.57 745.27 57.73 742.7 59.9C740.14 62.06 737.59 64.26 735.1 66.5C732.59 68.76 730.11 71.04 727.7 73.4C726.49 74.59 725.3 75.8 724.1 77C722.47 78.63 720.85 80.28 719.2 81.9C717.25 83.82 715.13 85.56 713.3 87.6C711.68 89.4 710.31 91.41 708.8 93.3C707.28 95.21 705.69 97.06 704.2 99C702.79 100.83 701.43 102.7 700.1 104.6C698.79 106.47 697.5 108.36 696.3 110.3C695.14 112.17 694.1 114.1 693 116"/>
+          <clipPath id="yc"><path clip-rule="evenodd" d="M-1802-1802h3604v3604h-3604zM707.94 0a707.94 707.94 0 1 0-1415.88 0a707.94 707.94 0 1 0 1415.88 0z"/></clipPath></defs>
+          <g stroke-width="16.74" stroke-linejoin="miter" stroke-miterlimit="4" clip-path="url(#yc)">
+          <use href="#yp"/><use href="#yq"/>
+          <use href="#yp" transform="rotate(45)"/><use href="#yq" transform="rotate(45)"/>
+          <use href="#yp" transform="rotate(90)"/><use href="#yq" transform="rotate(90)"/>
+          <use href="#yp" transform="rotate(135)"/><use href="#yq" transform="rotate(135)"/>
+          <use href="#yp" transform="rotate(180)"/><use href="#yq" transform="rotate(180)"/>
+          <use href="#yp" transform="rotate(225)"/><use href="#yq" transform="rotate(225)"/>
+          <use href="#yp" transform="rotate(270)"/><use href="#yq" transform="rotate(270)"/>
+          <use href="#yp" transform="rotate(315)"/><use href="#yq" transform="rotate(315)"/>
+          </g>
+          <g stroke-width="12.5" stroke-linejoin="miter" stroke-miterlimit="10">
+          <polygon points="-132.16,-79.57 132.16,-79.57 0,151.24"/>
+          <polygon points="-221.88,-131.89 221.88,-131.89 0,255.61"/>
+          <polygon points="-311.52,-184.09 311.52,-184.09 0,359.97"/>
+          <polygon points="-401.05,-236.08 401.05,-236.08 0,464.34"/>
+          <polygon points="-490.69,-288.28 490.69,-288.28 0,568.69"/>
+          </g>
+          <circle r="28.5" fill="#e8e8e8" stroke="none"/>
+        </svg>
+      </figure>
+      <article>
+        <details name="kalika_barnam" open>
+          <summary>Who is she?</summary>
+          <p>
+            The more I get to know her,<br />
+            the more I realize I don't know anything.
+          </p>
+        </details>
+        <details name="kalika_barnam">
+          <summary>How would you describe her?</summary>
+          <p>
+            She is everything I can think of;<br />
+            also everything my brain is not able to comprehend.
+          </p>
+        </details>
+        <details name="kalika_barnam">
+          <summary>How should someone start worshipping her?</summary>
+          <p>
+            Worshipping her is not something you start;<br />
+            it is she who decides if you should be.
+          </p>
+        </details>
+        <details name="kalika_barnam">
+          <summary>What can a person offer to the goddess?</summary>
+          <p>Nothing except pure love from our hearts.</p>
+        </details>
+      </article>
+    </noscript>
+
+    <!-- ════════════════════════════════════════════════════════════
+         3D PAGE - canvas + UI shell (hidden when JS is off)
+         ════════════════════════════════════════════════════════════ -->
+    <canvas id="three-canvas"></canvas>
+
+    <div id="ui-shell">
+      <header class="ui-header">
+        <h1 class="title-mantra">ॐ क्रीं कालिकायै नमः</h1>
+        <div class="title-line"></div>
+      </header>
+
+      <div class="canvas-spacer"></div>
+
+      <footer class="ui-footer">
+        <button class="auto-btn" id="auto-btn">
+          ▷&nbsp;&nbsp;Resume Rotation
+        </button>
+      </footer>
+    </div>
+
+    <!-- 3D ENGINE - plain WebGL, no library -->
+    <script>
+      /*
+       * The <noscript> block above carries a complete 2D version of this page,
+       * for a visitor who has JavaScript switched off. It does not cover the
+       * commoner failure: JavaScript on and WebGL unavailable - WebGL disabled, or a
+       * device whose driver will not give a browser a context. The engine then
+       * threw on its first line and what was left was a black page, scroll
+       * locked, carrying a heading and a button that did nothing.
+       *
+       * <noscript> content is parsed as text when scripting is enabled, so its
+       * textContent is the markup, and this puts it back as markup.
+       */
+      function showFallback() {
+        var source = document.querySelector("noscript");
+        if (!source) return false;
+        // The scroll lock is an inline style and outranks the 2D stylesheet.
+        document.documentElement.style.overflow = "";
+        document.body.style.overflow = "";
+        document.body.innerHTML = source.textContent;
+        return true;
+      }
+    </script>
+    <script>
+      /*
+       * 3D Kalika Yantra - plain WebGL, no library.
+       *
+       * Every number in YANTRA below was measured from img/yantra.webp
+       * (3604 x 3604). The unit is one pixel of that picture, the origin is
+       * the picture's centre, and y points down as it does in the picture.
+       * Seen from the front the model is the picture; turn it and each part
+       * of the yantra sits on its own level, the Bindu at the summit and the
+       * Bhupura at the base.
+       */
+      const YANTRA = {
+        half: 1802, // half the picture's side
+        white: 232 / 255, // the picture's line colour, rgb(232,232,232)
+
+        // pulse: how far the Bindu swells and shrinks about its true size,
+        // and how fast (radians a second)
+        bindu: { r: 28.5, z: 1320, pulse: 0.28, rate: 2.6 },
+
+        // Trikona: five triangles, innermost first. Each is the meeting of
+        // three lines given by their distance from the centre: the top side
+        // is level, the two flanks lean 0.205 degrees off 60.
+        trikona: {
+          width: 12.5,
+          flank: 30 - 0.205, // degrees, direction of a flank's normal
+          top: [79.57, 131.89, 184.09, 236.08, 288.28],
+          side: [75.15, 127.01, 178.87, 230.73, 282.58],
+          z: [1050, 855, 675, 505, 345],
+        },
+
+        // Chakra: four circles, then the two that ring the lotus.
+        circles: [
+          { r: 586.93, w: 12.5, z: 295 },
+          { r: 626.7, w: 12.67, z: 210 },
+          { r: 668.28, w: 12.5, z: 125 },
+          { r: 707.94, w: 12.48, z: 40 },
+          { r: 1074.44, w: 16.74, z: -330 },
+          { r: 1141.55, w: 16.74, z: -415 },
+        ],
+
+        // Padma: one side of one petal, in the petal's own frame - x along
+        // the petal's axis, y away from it. The other side is its mirror
+        // image and the other seven petals are turns of 45 degrees.
+        padma: {
+          width: 16.74,
+          outer: {
+            z: -200,
+            // The tip lies under the first lotus ring. Its sides meet at
+            // 28 degrees, too sharp for a mitre, so the point is cut short.
+            apex: 1064,
+            apexAngle: 14,
+            mitre: 12,
+            // from the tip down to the foot, where two neighbouring petals
+            // run together and into the outermost Chakra circle
+            // prettier-ignore
+            side: [[1058.0, 1.4], [1052.0, 3.2], [1046.0, 5.2], [1040.0, 7.5], [1034.0, 9.9], [1019.2, 16.3], [1008.1, 21.9], [997.3, 27.7], [986.8, 34.0], [976.7, 40.6], [966.8, 47.6], [957.3, 54.9], [948.1, 62.6], [939.2, 70.7], [930.7, 79.2], [922.5, 88.1], [914.6, 97.2], [907.1, 106.9], [900.1, 117.0], [893.4, 127.6], [887.2, 138.7], [881.4, 150.2], [876.1, 162.4], [871.1, 174.9], [865.6, 186.8], [859.6, 198.2], [853.2, 209.0], [831.1, 238.4], [822.6, 246.9], [813.4, 254.6], [803.7, 261.8], [793.4, 268.1], [782.2, 273.6], [770.3, 278.3], [757.6, 282.0], [743.7, 284.5], [728.8, 285.6], [712.6, 285.4], [704.7, 284.6], [696.6, 283.4], [688.6, 281.9], [680.7, 280.0], [672.9, 277.8], [665.3, 275.3], [657.8, 272.4], [650.4, 269.4]],
+          },
+          inner: {
+            z: -90,
+            apex: 855.8,
+            apexAngle: 14.6,
+            // prettier-ignore
+            side: [[850.0, 1.6], [842.0, 4.2], [836.0, 6.3], [830.0, 8.8], [819.6, 12.9], [810.3, 17.1], [801.3, 21.6], [792.4, 26.2], [783.7, 31.1], [775.1, 36.4], [766.8, 41.8], [758.6, 47.5], [750.5, 53.5], [742.7, 59.9], [735.1, 66.5], [727.7, 73.4], [724.1, 77.0], [719.2, 81.9], [713.3, 87.6], [708.8, 93.3], [704.2, 99.0], [700.1, 104.6], [696.3, 110.3], [693.0, 116.0]],
+          },
+        },
+
+        // Bhupura: two lines, the outer (A) and the inner (B). One quarter
+        // of each is listed; the rest are quarter turns.
+        bhupura: {
+          width: 20.9,
+          // In the picture a level stroke lying above its twin is 7.65px
+          // heavier on its upper edge. The picture is the source of truth,
+          // so the model carries the same weight. Set to 0 for even lines.
+          heavy: 7.65,
+          lines: [
+            { z: -700, square: 1306.2, neck: 286.6, under: 1448.9, head: 722.3, top: 1696.5 },
+            { z: -520, square: 1239.2, neck: 219.7, under: 1515.7, head: 655.4, top: 1629.5 },
+          ],
+          // level strokes that carry the extra weight: [line, y, x0, x1]
+          // prettier-ignore
+          heavyStrokes: [
+            [0, -1696.5, -722.3, 722.3], [0, -1306.2, -1306.2, -286.6], [0, -1306.2, 286.6, 1306.2],
+            [0, -722.3, -1696.5, -1448.9], [0, -722.3, 1448.9, 1696.5],
+            [0, -286.6, -1448.9, -1306.2], [0, -286.6, 1306.2, 1448.9],
+            [0, 1448.9, -722.3, -286.6], [0, 1448.9, 286.6, 722.3],
+            [1, -1515.7, -655.4, -219.7], [1, -1515.7, 219.7, 655.4],
+            [1, 219.7, -1515.7, -1239.2], [1, 219.7, 1239.2, 1515.7],
+            [1, 655.4, -1629.5, -1515.7], [1, 655.4, 1515.7, 1629.5],
+            [1, 1239.2, -1239.2, -219.7], [1, 1239.2, 219.7, 1239.2],
+            [1, 1629.5, -655.4, 655.4],
+          ],
+        },
+      };
+
+      /* --- Geometry: every stroke becomes a solid bar ---------------- */
+      function buildYantra(Y) {
+        const pos = [],
+          nor = [];
+        const RAD = Math.PI / 180;
+
+        // picture (x, y down) -> model (x, y up)
+        function vert(p, z, n) {
+          pos.push(p[0], -p[1], z);
+          nor.push(n[0], -n[1], n[2]);
+        }
+        function quad(a, b, c, d, za, zb, zc, zd, n) {
+          vert(a, za, n), vert(b, zb, n), vert(c, zc, n);
+          vert(a, za, n), vert(c, zc, n), vert(d, zd, n);
+        }
+        const UP = [0, 0, 1],
+          DOWN = [0, 0, -1];
+
+        // A line of the given width along pts, with mitred corners, made
+        // solid: a top face, a bottom face and the walls between them.
+        // mitre: the furthest a corner's point may reach past the corner.
+        // endRadius: nothing of the line reaches inside a circle of that
+        // radius, so a line that runs into a ring stops flush under it.
+        function stroke(pts, w, closed, z, h, mitre, endRadius) {
+          const n = pts.length,
+            L = [],
+            R = [];
+          const dir = (a, b) => {
+            const x = b[0] - a[0],
+              y = b[1] - a[1],
+              l = Math.hypot(x, y) || 1;
+            return [x / l, y / l];
+          };
+          for (let i = 0; i < n; i++) {
+            const prev = i > 0 ? pts[i - 1] : closed ? pts[n - 1] : null;
+            const next = i < n - 1 ? pts[i + 1] : closed ? pts[0] : null;
+            const d1 = prev ? dir(prev, pts[i]) : dir(pts[i], next);
+            const d2 = next ? dir(pts[i], next) : d1;
+            const n1 = [-d1[1], d1[0]],
+              n2 = [-d2[1], d2[0]];
+            let mx = n1[0] + n2[0],
+              my = n1[1] + n2[1];
+            const ml = Math.hypot(mx, my);
+            if (ml < 1e-6) (mx = n1[0]), (my = n1[1]);
+            else (mx /= ml), (my /= ml);
+            const k = w / 2 / Math.max(mx * n1[0] + my * n1[1], 0.02);
+            // the outside of the bend is the side the path turns away from
+            const left = d1[0] * d2[1] - d1[1] * d2[0] > 0;
+            const kl = left ? k : Math.min(k, mitre || Infinity),
+              kr = left ? Math.min(k, mitre || Infinity) : k;
+            L.push([pts[i][0] + mx * kl, pts[i][1] + my * kl]);
+            R.push([pts[i][0] - mx * kr, pts[i][1] - my * kr]);
+          }
+          if (endRadius)
+            L.concat(R).forEach((p) => {
+              const r = Math.hypot(p[0], p[1]);
+              if (r < endRadius) (p[0] *= endRadius / r), (p[1] *= endRadius / r);
+            });
+          const zt = z + h / 2,
+            zb = z - h / 2;
+          const last = closed ? n : n - 1;
+          for (let i = 0; i < last; i++) {
+            const j = (i + 1) % n;
+            const d = dir(pts[i], pts[j]);
+            const sn = [-d[1], d[0], 0];
+            quad(L[i], R[i], R[j], L[j], zt, zt, zt, zt, UP);
+            quad(L[i], R[i], R[j], L[j], zb, zb, zb, zb, DOWN);
+            quad(L[i], L[j], L[j], L[i], zt, zt, zb, zb, sn);
+            quad(R[i], R[j], R[j], R[i], zt, zt, zb, zb, [-sn[0], -sn[1], 0]);
+          }
+          if (!closed) {
+            const d0 = dir(pts[1], pts[0]),
+              d1 = dir(pts[n - 2], pts[n - 1]);
+            quad(L[0], R[0], R[0], L[0], zt, zt, zb, zb, [d0[0], d0[1], 0]);
+            quad(L[n - 1], R[n - 1], R[n - 1], L[n - 1], zt, zt, zb, zb, [d1[0], d1[1], 0]);
+          }
+        }
+
+        // A smooth curve through the given points (a cubic through each
+        // span, slopes taken from the neighbours). startAngle fixes the
+        // direction the curve leaves its first point in.
+        function smooth(p, startAngle) {
+          const n = p.length,
+            len = [],
+            tan = [];
+          for (let i = 0; i < n - 1; i++)
+            len.push(Math.hypot(p[i + 1][0] - p[i][0], p[i + 1][1] - p[i][1]));
+          for (let i = 0; i < n; i++) {
+            let tx, ty;
+            if (i === 0 || i === n - 1) {
+              const a = i === 0 ? 0 : n - 2;
+              tx = (p[a + 1][0] - p[a][0]) / len[a];
+              ty = (p[a + 1][1] - p[a][1]) / len[a];
+            } else {
+              const a = len[i - 1],
+                b = len[i];
+              tx = ((p[i][0] - p[i - 1][0]) / a) * b + ((p[i + 1][0] - p[i][0]) / b) * a;
+              ty = ((p[i][1] - p[i - 1][1]) / a) * b + ((p[i + 1][1] - p[i][1]) / b) * a;
+              const l = Math.hypot(tx, ty);
+              (tx /= l), (ty /= l);
+            }
+            tan.push([tx, ty]);
+          }
+          if (startAngle !== undefined)
+            tan[0] = [-Math.cos(startAngle * RAD), Math.sin(startAngle * RAD)];
+          const out = [p[0]];
+          for (let i = 0; i < n - 1; i++) {
+            const steps = Math.max(1, Math.ceil(len[i] / 3));
+            for (let s = 1; s <= steps; s++) {
+              const t = s / steps,
+                t2 = t * t,
+                t3 = t2 * t;
+              const h0 = 2 * t3 - 3 * t2 + 1,
+                h1 = t3 - 2 * t2 + t,
+                h2 = -2 * t3 + 3 * t2,
+                h3 = t3 - t2;
+              out.push([
+                h0 * p[i][0] + h1 * len[i] * tan[i][0] + h2 * p[i + 1][0] + h3 * len[i] * tan[i + 1][0],
+                h0 * p[i][1] + h1 * len[i] * tan[i][1] + h2 * p[i + 1][1] + h3 * len[i] * tan[i + 1][1],
+              ]);
+            }
+          }
+          return out;
+        }
+
+        const polar = (r, deg) => [r * Math.cos(deg * RAD), r * Math.sin(deg * RAD)];
+        const turn = (p, deg) => {
+          const c = Math.cos(deg * RAD),
+            s = Math.sin(deg * RAD);
+          return [p[0] * c - p[1] * s, p[0] * s + p[1] * c];
+        };
+
+        /* 1. Bindu - a sphere, so it is the picture's dot from every side.
+              It is built first: its vertices lead the buffer, and are drawn
+              on their own so that it can pulse. */
+        (function () {
+          const { r, z } = Y.bindu,
+            A = 20,
+            B = 40;
+          const at = (i, j) => {
+            const th = (i / A) * Math.PI,
+              ph = (j / B) * 2 * Math.PI;
+            return [r * Math.sin(th) * Math.cos(ph), r * Math.sin(th) * Math.sin(ph), r * Math.cos(th)];
+          };
+          for (let i = 0; i < A; i++)
+            for (let j = 0; j < B; j++) {
+              const a = at(i, j),
+                b = at(i + 1, j),
+                c = at(i + 1, j + 1),
+                d = at(i, j + 1);
+              quad(a, b, c, d, z + a[2], z + b[2], z + c[2], z + d[2], UP);
+            }
+        })();
+
+        /* 2. Trikona */
+        (function () {
+          const T = Y.trikona;
+          const meet = (n1, d1, n2, d2) => {
+            const det = n1[0] * n2[1] - n1[1] * n2[0];
+            return [(d1 * n2[1] - d2 * n1[1]) / det, (n1[0] * d2 - n2[0] * d1) / det];
+          };
+          const top = [0, -1],
+            right = polar(1, T.flank),
+            left = polar(1, 180 - T.flank);
+          T.top.forEach((dt, i) => {
+            const ds = T.side[i];
+            stroke(
+              [meet(top, dt, left, ds), meet(top, dt, right, ds), meet(right, ds, left, ds)],
+              T.width, true, T.z[i], T.width,
+            );
+          });
+        })();
+
+        /* 3. Chakra and the lotus rings */
+        Y.circles.forEach((c) => {
+          const pts = [];
+          for (let i = 0; i < 360; i++) pts.push(polar(c.r, i));
+          stroke(pts, c.w, true, c.z, c.w);
+        });
+
+        /* 4. Padma */
+        (function () {
+          const P = Y.padma;
+          const both = (half) =>
+            half
+              .slice(1)
+              .reverse()
+              .map((p) => [p[0], -p[1]])
+              .concat(half);
+          const o = P.outer,
+            n = P.inner;
+          const outerHalf = smooth([[o.apex, 0]].concat(o.side), o.apexAngle);
+          const innerHalf = smooth([[n.apex, 0]].concat(n.side), n.apexAngle);
+          const ring = Y.circles[3].r; // the inner petals stand on this circle
+          for (let k = 0; k < 8; k++) {
+            stroke(both(outerHalf).map((p) => turn(p, 45 * k)), P.width, false, o.z, P.width, o.mitre);
+            stroke(both(innerHalf).map((p) => turn(p, 45 * k)), P.width, false, n.z, P.width, 0, ring);
+          }
+        })();
+
+        /* 5. Bhupura */
+        (function () {
+          const B = Y.bhupura,
+            w = B.width;
+          B.lines.forEach((l) => {
+            const q = [
+              [-l.square, -l.square], [-l.neck, -l.square], [-l.neck, -l.under],
+              [-l.head, -l.under], [-l.head, -l.top], [l.head, -l.top],
+              [l.head, -l.under], [l.neck, -l.under], [l.neck, -l.square],
+            ];
+            const pts = [];
+            for (let k = 0; k < 4; k++) q.forEach((p) => pts.push(turn(p, 90 * k)));
+            stroke(pts, w, true, l.z, w);
+          });
+          if (B.heavy > 0)
+            B.heavyStrokes.forEach(([line, y, x0, x1]) => {
+              const yc = y - w / 2 - B.heavy / 2;
+              stroke(
+                [[x0 - w / 2, yc], [x1 + w / 2, yc]],
+                B.heavy, false, B.lines[line].z, w,
+              );
+            });
+        })();
+
+        return { pos: new Float32Array(pos), nor: new Float32Array(nor), bindu: 20 * 40 * 6 };
+      }
+
+      function startYantra() {
+        const HEADER_H = 100; // px - matches --header-h
+        const FOOTER_H = 64; // px - matches --footer-h
+        const Y = YANTRA;
+
+        const canvas = document.getElementById("three-canvas");
+        const opts = { antialias: true, alpha: false, depth: true };
+        const gl =
+          canvas.getContext("webgl", opts) ||
+          canvas.getContext("experimental-webgl", opts);
+        if (!gl) throw new Error("WebGL is not available");
+
+        function program(vs, fs) {
+          const p = gl.createProgram();
+          [
+            [gl.VERTEX_SHADER, vs],
+            [gl.FRAGMENT_SHADER, fs],
+          ].forEach(([type, src]) => {
+            const s = gl.createShader(type);
+            gl.shaderSource(s, src);
+            gl.compileShader(s);
+            if (!gl.getShaderParameter(s, gl.COMPILE_STATUS))
+              throw new Error(gl.getShaderInfoLog(s));
+            gl.attachShader(p, s);
+          });
+          gl.linkProgram(p);
+          if (!gl.getProgramParameter(p, gl.LINK_STATUS))
+            throw new Error(gl.getProgramInfoLog(p));
+          return p;
+        }
+
+        /* --- The yantra ------------------------------------------- */
+        const prog = program(
+          `attribute vec3 aPos;
+           attribute vec3 aNor;
+           uniform mat3 uRot;
+           uniform vec2 uScale;
+           uniform vec2 uCentre;
+           uniform float uPersp;
+           uniform vec4 uPulse; // centre and scale
+           varying float vLight;
+           void main() {
+             vec3 p = uRot * (uPulse.xyz + (aPos - uPulse.xyz) * uPulse.w);
+             float w = 1.0 - uPersp * p.z;
+             gl_Position = vec4(p.xy * uScale + uCentre * w, -p.z * w / 4000.0, w);
+             vec3 n = uRot * aNor;
+             float wall = 0.42 + 0.36 * max(dot(n, vec3(0.39, 0.69, 0.61)), 0.0);
+             vLight = aNor.z > 0.5 ? 1.0 : aNor.z < -0.5 ? 0.4 : wall;
+           }`,
+          `precision mediump float;
+           uniform float uWhite;
+           varying float vLight;
+           void main() { gl_FragColor = vec4(vec3(uWhite * vLight), 1.0); }`,
+        );
+        const mesh = buildYantra(Y);
+        const count = mesh.pos.length / 3;
+        const posBuf = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, posBuf);
+        gl.bufferData(gl.ARRAY_BUFFER, mesh.pos, gl.STATIC_DRAW);
+        const norBuf = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, norBuf);
+        gl.bufferData(gl.ARRAY_BUFFER, mesh.nor, gl.STATIC_DRAW);
+        const loc = {
+          pos: gl.getAttribLocation(prog, "aPos"),
+          nor: gl.getAttribLocation(prog, "aNor"),
+          rot: gl.getUniformLocation(prog, "uRot"),
+          scale: gl.getUniformLocation(prog, "uScale"),
+          centre: gl.getUniformLocation(prog, "uCentre"),
+          persp: gl.getUniformLocation(prog, "uPersp"),
+          pulse: gl.getUniformLocation(prog, "uPulse"),
+          white: gl.getUniformLocation(prog, "uWhite"),
+        };
+
+        /* --- Sky: a nebula, drawn small and stretched over the screen
+               (it has no fine detail to lose), behind a field of stars -- */
+        const skyProg = program(
+          `attribute vec2 aP;
+           void main() { gl_Position = vec4(aP, 0.0, 1.0); }`,
+          `#ifdef GL_FRAGMENT_PRECISION_HIGH
+           precision highp float;
+           #else
+           precision mediump float;
+           #endif
+           uniform vec2 uRes;
+           uniform vec2 uShift;
+           uniform float uTime;
+           float hash(vec2 p) {
+             p = fract(p * vec2(0.1031, 0.1030));
+             p += dot(p, p.yx + 33.33);
+             return fract((p.x + p.y) * p.x);
+           }
+           float noise(vec2 p) {
+             vec2 i = floor(p), f = fract(p);
+             f = f * f * (3.0 - 2.0 * f);
+             return mix(mix(hash(i), hash(i + vec2(1.0, 0.0)), f.x),
+                        mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), f.x), f.y);
+           }
+           float fbm(vec2 p) {
+             float v = 0.0, a = 0.5;
+             for (int i = 0; i < 5; i++) {
+               v += a * noise(p);
+               p = mat2(1.6, 1.2, -1.2, 1.6) * p + 7.1;
+               a *= 0.5;
+             }
+             return v;
+           }
+           void main() {
+             vec2 uv = (gl_FragCoord.xy - 0.5 * uRes) / min(uRes.x, uRes.y);
+             // the cloud field is turned a quarter turn clockwise, which puts
+             // a dark reach of it behind the heading
+             vec2 p = vec2(-uv.y, uv.x) * 1.7 + uShift + 11.0;
+             float t = uTime * 0.012;
+             // clouds folded through themselves, drifting slowly
+             vec2 q = vec2(fbm(p + t), fbm(p + vec2(5.2, 1.3) - t));
+             vec2 r = vec2(fbm(p + 2.2 * q + vec2(1.7, 9.2) + 0.6 * t),
+                           fbm(p + 2.2 * q + vec2(8.3, 2.8) - 0.6 * t));
+             float f = fbm(p + 2.4 * r);
+             float cloud = smoothstep(0.3, 0.95, f);
+             vec3 col = mix(vec3(0.07, 0.03, 0.22), vec3(0.50, 0.03, 0.12), smoothstep(0.25, 0.75, q.x));
+             col = mix(col, vec3(0.10, 0.20, 0.45), 0.6 * smoothstep(0.45, 0.85, r.y));
+             col = col * cloud * 1.15 + vec3(1.0, 0.55, 0.40) * pow(cloud, 5.0) * 0.5;
+             // dust lanes
+             col *= 0.35 + 0.65 * smoothstep(0.2, 0.7, fbm(p * 2.3 - 3.0 * q));
+             gl_FragColor = vec4(col * 0.8, 1.0);
+           }`,
+        );
+        const blitProg = program(
+          `attribute vec2 aP;
+           void main() { gl_Position = vec4(aP, 0.0, 1.0); }`,
+          `precision mediump float;
+           uniform sampler2D uTex;
+           uniform vec2 uRes;
+           uniform vec4 uHead; // the heading: centre x, centre y, half width, half height
+           void main() {
+             vec3 c = texture2D(uTex, gl_FragCoord.xy / uRes).rgb;
+             // whatever cloud drifts behind the heading is dimmed, so the
+             // mantra always stands on dark sky
+             vec2 h = (gl_FragCoord.xy - uHead.xy) / uHead.zw;
+             c *= 1.0 - 0.85 * exp(-dot(h, h));
+             // a grain of noise, so the dark gradients do not band
+             float n = fract(sin(dot(gl_FragCoord.xy, vec2(12.9898, 78.233))) * 43758.5453);
+             gl_FragColor = vec4(c + (n - 0.5) / 255.0, 1.0);
+           }`,
+        );
+        const skyBuf = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, skyBuf);
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+        const skyLoc = {
+          p: gl.getAttribLocation(skyProg, "aP"),
+          res: gl.getUniformLocation(skyProg, "uRes"),
+          shift: gl.getUniformLocation(skyProg, "uShift"),
+          time: gl.getUniformLocation(skyProg, "uTime"),
+        };
+        const blitLoc = {
+          p: gl.getAttribLocation(blitProg, "aP"),
+          res: gl.getUniformLocation(blitProg, "uRes"),
+          head: gl.getUniformLocation(blitProg, "uHead"),
+        };
+        const skyTex = gl.createTexture();
+        const skyFbo = gl.createFramebuffer();
+        let skyW = 0,
+          skyH = 0;
+        function skySize() {
+          // about 480 pixels on the short side
+          const k = 480 / Math.min(canvas.width, canvas.height);
+          skyW = Math.max(2, Math.round(canvas.width * k));
+          skyH = Math.max(2, Math.round(canvas.height * k));
+          gl.bindTexture(gl.TEXTURE_2D, skyTex);
+          gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, skyW, skyH, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+          gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+          gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+          gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+          gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+          gl.bindFramebuffer(gl.FRAMEBUFFER, skyFbo);
+          gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, skyTex, 0);
+          gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+        }
+        function drawSky(v) {
+          gl.disable(gl.DEPTH_TEST);
+          gl.bindBuffer(gl.ARRAY_BUFFER, skyBuf);
+          gl.bindFramebuffer(gl.FRAMEBUFFER, skyFbo);
+          gl.viewport(0, 0, skyW, skyH);
+          gl.useProgram(skyProg);
+          gl.enableVertexAttribArray(skyLoc.p);
+          gl.vertexAttribPointer(skyLoc.p, 2, gl.FLOAT, false, 0, 0);
+          gl.uniform2f(skyLoc.res, skyW, skyH);
+          // the sky slides a little as the yantra turns
+          gl.uniform2f(skyLoc.shift, -v.ry * 0.12, v.rx * 0.12);
+          gl.uniform1f(skyLoc.time, v.time);
+          gl.drawArrays(gl.TRIANGLES, 0, 3);
+          gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+          gl.viewport(0, 0, canvas.width, canvas.height);
+          gl.useProgram(blitProg);
+          gl.enableVertexAttribArray(blitLoc.p);
+          gl.vertexAttribPointer(blitLoc.p, 2, gl.FLOAT, false, 0, 0);
+          gl.bindTexture(gl.TEXTURE_2D, skyTex);
+          gl.uniform2f(blitLoc.res, canvas.width, canvas.height);
+          gl.uniform4f(
+            blitLoc.head,
+            canvas.width / 2,
+            canvas.height - 62 * dpr,
+            Math.min(300 * dpr, canvas.width * 0.55),
+            85 * dpr,
+          );
+          gl.drawArrays(gl.TRIANGLES, 0, 3);
+        }
+
+        const starProg = program(
+          `attribute vec3 aStar;
+           uniform float uSize;
+           varying float vA;
+           void main() {
+             gl_Position = vec4(aStar.xy, 0.999, 1.0);
+             gl_PointSize = uSize * (0.6 + aStar.z);
+             vA = 0.35 + 0.65 * aStar.z;
+           }`,
+          `precision mediump float;
+           uniform float uAlpha;
+           varying float vA;
+           void main() {
+             float d = length(gl_PointCoord - 0.5);
+             gl_FragColor = vec4(vec3(1.0), uAlpha * vA * smoothstep(0.5, 0.15, d));
+           }`,
+        );
+        const stars = new Float32Array(800 * 3);
+        for (let i = 0; i < stars.length; i += 3) {
+          stars[i] = Math.random() * 2 - 1;
+          stars[i + 1] = Math.random() * 2 - 1;
+          stars[i + 2] = Math.random();
+        }
+        const starBuf = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, starBuf);
+        gl.bufferData(gl.ARRAY_BUFFER, stars, gl.STATIC_DRAW);
+        const starLoc = {
+          star: gl.getAttribLocation(starProg, "aStar"),
+          size: gl.getUniformLocation(starProg, "uSize"),
+          alpha: gl.getUniformLocation(starProg, "uAlpha"),
+        };
+
+        /* --- View --------------------------------------------------- */
+        const FIT = 1.2; // breathing room around the Bhupura
+        const EYE = 4.2 * Y.half; // distance of the eye once the yantra is turned
+        const extent = Y.bhupura.lines[0].top + Y.bhupura.width / 2;
+        let zoom = 1,
+          dpr = 1,
+          clock = 0;
+
+        function resize() {
+          // at least two samples a pixel each way, so thin lines stay smooth
+          dpr = Math.min(Math.max(window.devicePixelRatio || 1, 2), 3);
+          canvas.width = Math.round(window.innerWidth * dpr);
+          canvas.height = Math.round(window.innerHeight * dpr);
+          canvas.style.width = window.innerWidth + "px";
+          canvas.style.height = window.innerHeight + "px";
+          skySize();
+        }
+
+        function rotation(rx, ry) {
+          const cx = Math.cos(rx),
+            sx = Math.sin(rx),
+            cy = Math.cos(ry),
+            sy = Math.sin(ry);
+          // Rx * Ry, column-major
+          return new Float32Array([cy, sx * sy, -cx * sy, 0, cx, sx, sy, -sx * cy, cx * cy]);
+        }
+
+        // view: { rx, ry, scaleX, scaleY, centreY, persp, stars, sky, time, pulse }
+        function draw(v) {
+          gl.viewport(0, 0, canvas.width, canvas.height);
+          gl.clearColor(0, 0, 0, 1);
+          gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+
+          if (v.sky) drawSky(v);
+
+          if (v.stars > 0.002) {
+            gl.useProgram(starProg);
+            gl.disable(gl.DEPTH_TEST);
+            gl.enable(gl.BLEND);
+            gl.blendFunc(gl.SRC_ALPHA, gl.ONE);
+            gl.bindBuffer(gl.ARRAY_BUFFER, starBuf);
+            gl.enableVertexAttribArray(starLoc.star);
+            gl.vertexAttribPointer(starLoc.star, 3, gl.FLOAT, false, 0, 0);
+            gl.uniform1f(starLoc.size, 1.1 * dpr);
+            gl.uniform1f(starLoc.alpha, 0.45 * v.stars);
+            gl.drawArrays(gl.POINTS, 0, stars.length / 3);
+            gl.disable(gl.BLEND);
+          }
+
+          gl.useProgram(prog);
+          gl.enable(gl.DEPTH_TEST);
+          gl.bindBuffer(gl.ARRAY_BUFFER, posBuf);
+          gl.enableVertexAttribArray(loc.pos);
+          gl.vertexAttribPointer(loc.pos, 3, gl.FLOAT, false, 0, 0);
+          gl.bindBuffer(gl.ARRAY_BUFFER, norBuf);
+          gl.enableVertexAttribArray(loc.nor);
+          gl.vertexAttribPointer(loc.nor, 3, gl.FLOAT, false, 0, 0);
+          gl.uniformMatrix3fv(loc.rot, false, rotation(v.rx, v.ry));
+          gl.uniform2f(loc.scale, v.scaleX, v.scaleY);
+          gl.uniform2f(loc.centre, 0, v.centreY);
+          gl.uniform1f(loc.persp, v.persp);
+          gl.uniform1f(loc.white, Y.white);
+          gl.uniform4f(loc.pulse, 0, 0, Y.bindu.z, v.pulse);
+          gl.drawArrays(gl.TRIANGLES, 0, mesh.bindu);
+          gl.uniform4f(loc.pulse, 0, 0, 0, 1);
+          gl.drawArrays(gl.TRIANGLES, mesh.bindu, count - mesh.bindu);
+        }
+
+        function view(rx, ry) {
+          const vw = window.innerWidth,
+            vh = window.innerHeight;
+          const usableH = vh - HEADER_H - FOOTER_H;
+          // screen pixels per picture pixel, so the yantra fills the space
+          // between header and footer with room to turn
+          const s = (Math.min(usableH, vw) / 2 / (extent * FIT)) * zoom;
+          // How far the yantra is turned away from the viewer. Face on, the
+          // yantra is the picture exactly - a plan, with no foreshortening.
+          // Depth comes in as it turns.
+          const tilt = Math.acos(Math.min(1, Math.abs(Math.cos(rx) * Math.cos(ry))));
+          const t = Math.min(1, tilt / 0.5);
+          const depth = t * t * (3 - 2 * t);
+          return {
+            rx, ry,
+            scaleX: (2 * s) / vw,
+            scaleY: (2 * s) / vh,
+            centreY: 1 - (2 * (HEADER_H + usableH / 2)) / vh,
+            persp: depth / EYE,
+            stars: 1,
+            sky: true,
+            time: clock,
+            pulse: 1 + Y.bindu.pulse * Math.sin(clock * Y.bindu.rate),
+          };
+        }
+
+        /* --- Interaction ------------------------------------------- */
+        window.__yantra = {
+          autoRotate: false,
+          setAuto: (v) => {
+            window.__yantra.autoRotate = v;
+          },
+          // The yantra alone, from the front, at the picture's own framing,
+          // n pixels square, as a PNG data URL - for laying over
+          // img/yantra.webp.
+          snapshot: (n) => {
+            const w = canvas.width,
+              h = canvas.height;
+            canvas.width = canvas.height = n;
+            draw({ rx: 0, ry: 0, scaleX: 1 / Y.half, scaleY: 1 / Y.half, centreY: 0, persp: 0, stars: 0, pulse: 1 });
+            const url = canvas.toDataURL("image/png");
+            canvas.width = w;
+            canvas.height = h;
+            return url;
+          },
+        };
+
+        const btn = document.getElementById("auto-btn");
+
+        function syncBtn(state) {
+          if (state) {
+            btn.textContent = "⟳  Auto-Rotating";
+            btn.classList.add("active");
+          } else {
+            btn.textContent = "▷  Resume Rotation";
+            btn.classList.remove("active");
+          }
+        }
+
+        let drag = false,
+          prev = { x: 0, y: 0 };
+        let tRX = 0,
+          tRY = 0,
+          cRX = 0,
+          cRY = 0,
+          autoY = 0;
+
+        btn.addEventListener("click", () => {
+          const next = !window.__yantra.autoRotate;
+          if (next) autoY = cRY;
+          window.__yantra.setAuto(next);
+          syncBtn(next);
+        });
+
+        const getPos = (e) =>
+          e.touches
+            ? { x: e.touches[0].clientX, y: e.touches[0].clientY }
+            : { x: e.clientX, y: e.clientY };
+
+        function start(e) {
+          if (e.target === btn) return;
+          drag = true;
+          window.__yantra.setAuto(false);
+          syncBtn(false);
+          prev = getPos(e);
+        }
+        function move(e) {
+          if (!drag) return;
+          const p = getPos(e);
+          tRY += (p.x - prev.x) * 0.009;
+          tRX += (p.y - prev.y) * 0.009;
+          tRX = Math.max(-1.3, Math.min(1.3, tRX));
+          prev = p;
+        }
+        document.addEventListener("mousedown", start);
+        document.addEventListener("touchstart", start, { passive: true });
+        document.addEventListener("mousemove", move);
+        document.addEventListener("touchmove", move, { passive: true });
+        document.addEventListener("mouseup", () => (drag = false));
+        document.addEventListener("touchend", () => (drag = false));
+
+        document.addEventListener(
+          "wheel",
+          (e) => {
+            zoom = Math.max(0.4, Math.min(4, zoom * Math.exp(-e.deltaY * 0.0012)));
+          },
+          { passive: true },
+        );
+
+        document.addEventListener("dblclick", (e) => {
+          if (e.target === btn) return;
+          tRX = tRY = cRX = cRY = autoY = 0;
+          zoom = 1;
+        });
+
+        /* --- Animation loop ---------------------------------------- */
+        resize();
+        window.addEventListener("resize", resize);
+
+        let then = performance.now();
+        (function animate(now) {
+          requestAnimationFrame(animate);
+          const dt = Math.min(0.1, ((now || then) - then) / 1000);
+          then = now || then;
+          clock += dt;
+
+          if (window.__yantra.autoRotate) {
+            autoY += dt * 0.22;
+            cRX += (0 - cRX) * 0.05;
+            cRY = autoY;
+            tRX = cRX;
+            tRY = autoY;
+          } else {
+            cRX += (tRX - cRX) * 0.07;
+            cRY += (tRY - cRY) * 0.07;
+            // settle exactly, so the front view is exactly the picture
+            if (Math.abs(tRX - cRX) < 1e-4) cRX = tRX;
+            if (Math.abs(tRY - cRY) < 1e-4) cRY = tRY;
+          }
+          draw(view(cRX, cRY));
+        })();
+      }
+    </script>
+    <script>
+      (function () {
+        // Lock scroll for the 3D experience - after, not before, the page
+        // knows it has a 3D experience to lock the scroll for.
+        try {
+          startYantra();
+          document.documentElement.style.overflow = "hidden";
+          document.body.style.overflow = "hidden";
+        } catch (error) {
+          // No WebGL context to be had: show the 2D page instead.
+          console.error("The 3D yantra could not start:", error);
+          showFallback();
+        }
+      })();
+    </script>
+  </body>
+</html>
