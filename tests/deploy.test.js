@@ -106,6 +106,15 @@ function referencedFiles() {
       wanted.add(path.posix.normalize(target));
     }
   }
+  /* A stylesheet a page loads uses what its url()s name: the font files. */
+  for (const sheet of [...wanted].filter((file) => file.endsWith(".css"))) {
+    if (!fs.existsSync(path.join(ROOT, sheet))) continue;
+    for (const match of read(sheet).matchAll(/url\(\s*["']?([^"')]+)["']?\s*\)/g)) {
+      const target = match[1].split(/[?#]/)[0];
+      if (/^([a-z]+:|\/\/|#)/i.test(target)) continue;
+      wanted.add(path.posix.normalize(path.posix.join(path.posix.dirname(sheet), target)));
+    }
+  }
   return wanted;
 }
 

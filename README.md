@@ -17,10 +17,10 @@ works from disk as well as from a server. If you would rather serve it:
 python -m http.server 8000     # or any other static server
 ```
 
-Both pages load one typeface, Newsreader, from Google Fonts, and fall back to
-Georgia or the system serif without it. Nothing else comes from another host:
-the 3D page is plain WebGL with no library, so the site works offline, just
-not in Newsreader.
+Both pages use one typeface, Newsreader, served from this site (`fonts/`), and
+fall back to Georgia or the system serif without it. Nothing comes from
+another host: the 3D page is plain WebGL with no library, so the site works
+offline, Newsreader included.
 
 ## The two pages
 
@@ -130,11 +130,15 @@ or leave out something a page needs.
 The Worker in the Cloudflare dashboard is called `home`, and the `name` in
 `wrangler.jsonc` must match it, or the build fails.
 
-## What is not here
+## Fonts
 
-- **No self-hosted fonts.** Both pages load Newsreader from Google Fonts, so
-  every visitor's IP address reaches Google. Self-hosting them would
-  stop that and would probably load faster.
+Newsreader is self-hosted (the author's choice, 2026-12-12), so no visitor's
+address reaches Google. `fonts/newsreader.css` holds the same faces Google
+Fonts serves for `Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800`
+(v26): variable weight and optical size, roman and italic, each in latin,
+latin-ext and vietnamese subsets with Google's unicode ranges, so a browser
+fetches only the subsets a page uses. The latin roman file is preloaded. The
+font is under the SIL Open Font License 1.1 (`OFL-Newsreader.txt`, kept in the repository, not uploaded).
 
 ## Layout
 
@@ -142,6 +146,7 @@ The Worker in the Cloudflare dashboard is called `home`, and the `name` in
 index.html            the poem
 css/theme.css         shared: colours, type, spacing
 css/index.css         the poem page only
+fonts/                Newsreader (newsreader.css, six woff2 files)
 js/age.js             the age counter, loaded by nothing
 favicon.ico
 devi/index.html       the yantra, 3D and 2D, styles inline
