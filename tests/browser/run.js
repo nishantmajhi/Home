@@ -190,6 +190,10 @@ function run(browser, dir, page) {
     [
       "--headless=new",
       "--disable-gpu",
+      // Software WebGL, for machines with no GPU such as GitHub's: Chrome no
+      // longer falls back to it unless told to.
+      "--use-angle=swiftshader",
+      "--enable-unsafe-swiftshader",
       "--no-sandbox",
       "--no-first-run",
       "--disable-extensions",
